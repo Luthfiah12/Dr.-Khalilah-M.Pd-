@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Khalilah, M.Pd. — Akademisi, Peneliti &amp; Tenaga Ahli Kebijakan Publik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF8F5',
+            cream: '#F3EFEA',
+            charcoal: '#1C1B1A',
+            slatewarm: '#57534E',
+            gold: '#B48A4E',
+            emeralddeep: '#1B3B36',
+            hairline: '#E6E0D6'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #1C1B1A;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .gold-rule {
+      background: linear-gradient(90deg, transparent, #B48A4E, transparent);
+      height: 1px;
+    }
+    .tab-active {
+      background-color: #1B3B36 !important;
+      color: #FAF8F5 !important;
+      border-color: #1B3B36 !important;
+    }
+    .is-hidden {
+      display: none !important;
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #FFFFFF !important; color: #000000 !important; }
+      section { break-inside: avoid; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="selection:bg-gold/20 selection:text-charcoal">
+
+  <!-- Navigasi Minimalis -->
+  <header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-hairline no-print">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#beranda" class="font-serif text-xl font-semibold tracking-wide text-charcoal">
+        Dr. Khalilah, M.Pd.
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-xs uppercase tracking-[0.16em] text-slatewarm font-medium">
+        <a href="#profil" class="hover:text-gold transition">Profil</a>
+        <a href="#pendidikan" class="hover:text-gold transition">Pendidikan</a>
+        <a href="#karir" class="hover:text-gold transition">Karir &amp; Kebijakan</a>
+        <a href="#publikasi" class="hover:text-gold transition">Publikasi</a>
+        <a href="#organisasi" class="hover:text-gold transition">Organisasi</a>
+      </nav>
+      <button type="button" onclick="window.print()" class="text-xs uppercase tracking-[0.15em] px-4 py-2 border border-gold text-charcoal hover:bg-gold hover:text-ivory transition font-medium">
+        Cetak / PDF
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section: Pure Editorial Typography (Tanpa Foto) -->
+  <section id="beranda" class="pt-20 pb-16 md:pt-28 md:pb-24 px-6 border-b border-hairline">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="text-xs uppercase tracking-[0.28em] text-gold font-medium mb-5">
+        Curriculum Vitae &amp; Portofolio Akademik
+      </p>
+      <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-semibold tracking-tight text-charcoal leading-[1.08] mb-6">
+        Dr. Khalilah, M.Pd.
+      </h1>
+      <div class="w-40 mx-auto gold-rule mb-7"></div>
+      <p class="font-serif italic text-xl sm:text-2xl text-slatewarm max-w-2xl mx-auto leading-relaxed mb-8">
+        Dosen Tetap UIN Syarif Hidayatullah Jakarta &bull; Tenaga Ahli Komisi X DPR RI &bull; Komisaris &amp; Peneliti Utama Indonesian Presidential Studies (IPS)
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-3 text-xs tracking-wider text-slatewarm mb-10">
+        <span class="px-3.5 py-1.5 bg-cream border border-hairline">Manajemen Pendidikan (S3 UNJ)</span>
+        <span class="px-3.5 py-1.5 bg-cream border border-hairline">Kebijakan Publik Pendidikan Tinggi</span>
+        <span class="px-3.5 py-1.5 bg-cream border border-hairline">Kepemimpinan &amp; Pemberdayaan Perempuan</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4 no-print">
+        <a href="mailto:khalilahkholilghozali@gmail.com" class="px-6 py-3 bg-emeralddeep text-ivory text-xs uppercase tracking-[0.18em] font-medium hover:bg-charcoal transition">
+          Hubungi via Email
+        </a>
+        <a href="https://wa.me/6281280799716" target="_blank" rel="noopener" class="px-6 py-3 border border-charcoal/30 text-charcoal text-xs uppercase tracking-[0.18em] font-medium hover:border-gold hover:text-gold transition">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01. Profil & Biodata -->
+  <section id="profil" class="py-16 md:py-20 px-6 border-b border-hairline bg-cream/40">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid md:grid-cols-12 gap-10 items-start">
+        <div class="md:col-span-4">
+          <p class="text-xs uppercase tracking-[0.24em] text-gold font-medium mb-2">01 / Identitas</p>
+          <h2 class="font-serif text-3xl md:text-4xl font-semibold text-charcoal">Profil &amp; Biodata</h2>
+        </div>
+        <div class="md:col-span-8 space-y-6">
+          <p class="text-slatewarm leading-relaxed text-sm md:text-base">
+            Akademisi, peneliti kebijakan pendidikan, dan praktisi legislasi pendidikan tinggi dengan pengalaman lebih dari dua dekade dalam perumusan regulasi nasional bersama Komisi X DPR RI (sejak 2011), pengembangan sumber daya manusia, serta kepemimpinan organisasi kemasyarakatan dan keilmuan tingkat nasional.
+          </p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
+            <div class="p-4 bg-ivory border border-hairline">
+              <div class="font-serif text-3xl font-semibold text-emeralddeep">4 Periode</div>
+              <div class="text-xs text-slatewarm mt-1">Tenaga Ahli Komisi X DPR RI</div>
+            </div>
+            <div class="p-4 bg-ivory border border-hairline">
+              <div class="font-serif text-3xl font-semibold text-emeralddeep">18+</div>
+              <div class="text-xs text-slatewarm mt-1">Tim Ahli Panja RUU &amp; Kebijakan</div>
+            </div>
+            <div class="p-4 bg-ivory border border-hairline">
+              <div class="font-serif text-3xl font-semibold text-emeralddeep">24</div>
+              <div class="text-xs text-slatewarm mt-1">Publikasi Ilmiah, Buku &amp; Riset</div>
+            </div>
+            <div class="p-4 bg-ivory border border-hairline">
+              <div class="font-serif text-3xl font-semibold text-emeralddeep">49</div>
+              <div class="text-xs text-slatewarm mt-1">Rekam Jejak Kepemimpinan</div>
+            </div>
+          </div>
+
+          <div class="bg-ivory border border-hairline divide-y divide-hairline text-sm">
+            <div class="p-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+              <span class="text-slatewarm font-medium">Nama Lengkap &amp; Gelar</span>
+              <span class="text-charcoal font-medium">Dr. Khalilah, M.Pd.</span>
+            </div>
+            <div class="p-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+              <span class="text-slatewarm font-medium">Tempat, Tanggal Lahir</span>
+              <span class="text-charcoal">Singkawang, 6 Juni 1982</span>
+            </div>
+            <div class="p-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+              <span class="text-slatewarm font-medium">Domisili</span>
+              <span class="text-charcoal">Tanjung Barat, Jagakarsa, Jakarta Selatan</span>
+            </div>
+            <div class="p-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+              <span class="text-slatewarm font-medium">Kontak Resmi</span>
+              <span class="text-charcoal">0812-8079-9716 &bull; khalilahkholilghozali@gmail.com</span>
+            </div>
+          </div>
+
+          <details class="bg-ivory border border-hairline p-4 text-sm group">
+            <summary class="cursor-pointer font-medium text-emeralddeep flex items-center justify-between list-none">
+              <span>Tampilkan Alamat Lengkap &amp; Data Keluarga</span>
+              <span class="text-gold text-xs uppercase tracking-widest group-open:hidden">+ Buka</span>
+              <span class="text-gold text-xs uppercase tracking-widest hidden group-open:inline">&minus; Tutup</span>
+            </summary>
+            <div class="mt-4 pt-4 border-t border-hairline space-y-3 text-slatewarm">
+              <div>
+                <span class="font-medium text-charcoal block">Alamat Lengkap:</span>
+                Jalan Poltangan Raya Belakang Mushola Al-Ikhlas H. Kicong No. 57 RT.03 RW.05, Tanjung Barat, Jagakarsa, Jakarta Selatan.
+              </div>
+              <div>
+                <span class="font-medium text-charcoal block">Status &amp; Suami:</span>
+                Menikah dengan <strong>Prof. Nyarwi Ahmad, Ph.D.</strong> (Guru Besar UGM)
+              </div>
+              <div>
+                <span class="font-medium text-charcoal block">Putra &amp; Putri:</span>
+                <ul class="list-disc list-inside mt-1 space-y-1">
+                  <li>Fathul Khabiir Prayoga (Mahasiswa UGM)</li>
+                  <li>Aisha Zuhairia Athena (Siswi SDN 01 Jaksel)</li>
+                  <li>David Pandu Darojat (Siswa SDN 12 Jaktim)</li>
+                  <li>Bima Faqih Abqory (Siswa TK Haruni Jaksel)</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. Pendidikan -->
+  <section id="pendidikan" class="py-16 md:py-20 px-6 border-b border-hairline">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-12">
+        <p class="text-xs uppercase tracking-[0.24em] text-gold font-medium mb-2">02 / Akademik</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-semibold text-charcoal">Riwayat Pendidikan</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 mb-10">
+        <div class="p-6 bg-cream/60 border border-gold/40">
+          <span class="text-xs uppercase tracking-widest text-gold font-semibold">2009 – 2014 &bull; Doktoral (S3)</span>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal mt-1">Universitas Negeri Jakarta (UNJ)</h3>
+          <p class="text-sm text-slatewarm mt-1">Jurusan Manajemen Pendidikan</p>
+        </div>
+        <div class="p-6 bg-cream/60 border border-hairline">
+          <span class="text-xs uppercase tracking-widest text-gold font-semibold">2006 – 2008 &bull; Magister (S2)</span>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal mt-1">Universitas Negeri Jakarta (UNJ)</h3>
+          <p class="text-sm text-slatewarm mt-1">Jurusan Manajemen Pendidikan</p>
+        </div>
+        <div class="p-6 bg-cream/60 border border-hairline">
+          <span class="text-xs uppercase tracking-widest text-gold font-semibold">2002 – 2006 &bull; Sarjana (S1)</span>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal mt-1">UIN Syarif Hidayatullah Jakarta</h3>
+          <p class="text-sm text-slatewarm mt-1">Jurusan KISP (Kependidikan Islam Supervisi Pendidikan), FITK</p>
+        </div>
+        <div class="p-6 bg-cream/60 border border-hairline">
+          <span class="text-xs uppercase tracking-widest text-gold font-semibold">2001 – 2002 &bull; Sarjana (S1)</span>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal mt-1">UIN Syarif Hidayatullah Jakarta</h3>
+          <p class="text-sm text-slatewarm mt-1">Jurusan PAI (Pendidikan Agama Islam), FITK (Pindah Jurusan)</p>
+        </div>
+      </div>
+
+      <details class="border border-hairline bg-ivory p-5">
+        <summary class="cursor-pointer font-medium text-sm text-charcoal flex items-center justify-between list-none">
+          <span>Lihat Riwayat Pendidikan Dasar &amp; Menengah (1990 – 2001)</span>
+          <span class="text-xs uppercase tracking-widest text-gold">7 Jenjang &darr;</span>
+        </summary>
+        <div class="mt-5 pt-5 border-t border-hairline grid sm:grid-cols-2 gap-4 text-sm">
+          <div class="p-3 bg-cream/40 border border-hairline">
+            <div class="text-xs text-gold font-medium">1998 – 2001</div>
+            <div class="font-medium text-charcoal">MAN Model Singkawang, Kal-Bar</div>
+            <div class="text-xs text-slatewarm">Jurusan IPA</div>
+          </div>
+          <div class="p-3 bg-cream/40 border border-hairline">
+            <div class="text-xs text-gold font-medium">1999 – 2000</div>
+            <div class="font-medium text-charcoal">MAN 2 Pontianak, Kal-Bar</div>
+            <div class="text-xs text-slatewarm">Kelas 2</div>
+          </div>
+          <div class="p-3 bg-cream/40 border border-hairline">
+            <div class="text-xs text-gold font-medium">1996 – 1998</div>
+            <div class="font-medium text-charcoal">MTs Zainul Ulum Singkawang, Kal-Bar</div>
+          </div>
+          <div class="p-3 bg-cream/40 border border-hairline">
+            <div class="text-xs text-gold font-medium">1995 – 1996</div>
+            <div class="font-medium text-charcoal">MTsN Model Bangkalan Madura, Ja-Tim</div>
+          </div>
+          <div class="p-3 bg-cream/40 border border-hairline">
+            <div class="text-xs text-gold font-medium">1994 – 1995</div>
+            <div class="font-medium text-charcoal">SD No. 2 Condong, Singkawang, Kal-Bar</div>
+          </div>
+          <div class="p-3 bg-cream/40 border border-hairline">
+            <div class="text-xs text-gold font-medium">1991 – 1992</div>
+            <div class="font-medium text-charcoal">SD Muhammadiyah Kampung Tengah, Singkawang, Kal-Bar</div>
+          </div>
+          <div class="p-3 bg-cream/40 border border-hairline">
+            <div class="text-xs text-gold font-medium">1990 – 1992</div>
+            <div class="font-medium text-charcoal">SD No. 18 Roban, Singkawang, Kal-Bar</div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 03. Pengalaman Kerja & Kebijakan Publik (Static HTML + Filter) -->
+  <section id="karir" class="py-16 md:py-20 px-6 border-b border-hairline bg-cream/30">
+    <div class="max-w-5xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="text-xs uppercase tracking-[0.24em] text-gold font-medium mb-2">03 / Profesional &amp; Legislasi</p>
+          <h2 class="font-serif text-3xl md:text-4xl font-semibold text-charcoal">Pengalaman Kerja &amp; Tim Ahli</h2>
+        </div>
+        <div class="w-full md:w-72 no-print">
+          <input type="text" id="searchCareer" placeholder="Cari posisi, Panja, atau instansi..." class="w-full px-4 py-2 text-sm bg-ivory border border-hairline focus:outline-none focus:border-gold" />
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-8 no-print" id="careerFilters">
+        <button type="button" data-filter="all" class="career-btn tab-active px-4 py-2 text-xs uppercase tracking-wider border border-hairline transition">Semua (42)</button>
+        <button type="button" data-filter="akademik" class="career-btn px-4 py-2 text-xs uppercase tracking-wider border border-hairline bg-ivory hover:border-gold transition">Akademik &amp; Riset</button>
+        <button type="button" data-filter="dpr" class="career-btn px-4 py-2 text-xs uppercase tracking-wider border border-hairline bg-ivory hover:border-gold transition">Komisi X DPR RI &amp; Panja</button>
+        <button type="button" data-filter="konsultan" class="career-btn px-4 py-2 text-xs uppercase tracking-wider border border-hairline bg-ivory hover:border-gold transition">Konsultan, Seleksi &amp; Publik</button>
+      </div>
+
+      <div id="careerList" class="space-y-3">
+        <div data-cat="akademik" class="career-item p-5 bg-ivory border border-gold/60 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Dosen Tetap</div><div class="text-sm text-slatewarm">UIN Syarif Hidayatullah Jakarta</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2021 – Sekarang</div>
+        </div>
+        <div data-cat="akademik" class="career-item p-5 bg-ivory border border-gold/60 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Komisaris dan Peneliti Utama</div><div class="text-sm text-slatewarm">Indonesian Presidential Studies (IPS)</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2019 – Sekarang</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-gold/60 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tenaga Ahli Komisi X DPR RI (4 Periode)</div><div class="text-sm text-slatewarm">Dewan Perwakilan Rakyat Republik Indonesia</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2011 – Sekarang</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-gold/60 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Seleksi Penerimaan Mahasiswa Baru (SPMB)</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2026</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Perguruan Tinggi Kementerian dan Lembaga (PTKL)</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2025</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Peningkatan Literasi dan Tenaga Kependidikan</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2023</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Perguruan Tinggi</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2022 – 2023</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Merdeka Belajar Kampus Merdeka (MBKM)</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2022</div>
+        </div>
+        <div data-cat="konsultan" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Kepala Sekretariat DPP</div><div class="text-sm text-slatewarm">Hebitren Indonesia (Himpunan Ekonomi Bisnis Pesantren)</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2021 – 2022</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Peta Jalan Pendidikan</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2021</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Pembelajaran Jarak Jauh</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2020</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Persiapan PON XX Tahun 2020</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2019</div>
+        </div>
+        <div data-cat="konsultan" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Calon Anggota DPD RI</div><div class="text-sm text-slatewarm">Daerah Pemilihan Kalimantan Barat</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2019</div>
+        </div>
+        <div data-cat="konsultan" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Seleksi Pejabat Eselon II</div><div class="text-sm text-slatewarm">Kementerian Pemuda dan Olahraga (Kemenpora RI)</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2019</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Akreditasi Perguruan Tinggi Program Studi</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2019</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Evaluasi Pendidikan Tinggi</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2018</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Standar Nasional Pendidikan Dasar dan Menengah</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2018</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja RUU Serah Simpan Karya Cetak dan Karya Rekam (SSKCKR)</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2017 – 2018</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Standar Nasional Pendidikan Tinggi (SN DIKTI)</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2017</div>
+        </div>
+        <div data-cat="akademik" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Dosen</div><div class="text-sm text-slatewarm">Universitas Muhammadiyah Prof. DR. HAMKA (Uhamka) Pasar Rebo, Jakarta</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2016 – 2018</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Beasiswa Dikti dan SM3T</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2016</div>
+        </div>
+        <div data-cat="konsultan" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Ketua Dewan Juri Seleksi Pemilihan FKDM</div><div class="text-sm text-slatewarm">Forum Kewaspadaan Dini Masyarakat se-Jakarta Pusat</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2015</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Bantuan Operasional PTN (BOPTN)</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2015</div>
+        </div>
+        <div data-cat="akademik" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Dosen</div><div class="text-sm text-slatewarm">Sekolah Tinggi Agama Islam Persis (STAI Persis) Bambu Apus, Jakarta</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2014 – 2018</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja RUU Sistem Perbukuan</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2014 – 2017</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Pengembangan Perpustakaan dan Minat Baca</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2014</div>
+        </div>
+        <div data-cat="konsultan" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Konsultan / Tim Materi Nasional Pelatihan Kecakapan Keorangtuaan</div><div class="text-sm text-slatewarm">KOWANI – Kemdikbud RI di 15 Kabupaten/Kota</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2014</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Wajib Belajar 12 Tahun</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2013</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja Kurikulum</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2013</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja RUU Kebudayaan</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2012 – 2017</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja E-Pembelajaran dan Evaluasi Jardiknas</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2012</div>
+        </div>
+        <div data-cat="dpr" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Tim Ahli Panja UU No. 12 Tahun 2012 tentang Pendidikan Tinggi</div><div class="text-sm text-slatewarm">Komisi X DPR RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2011 – 2012</div>
+        </div>
+        <div data-cat="konsultan" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Konsultan / Tim Materi Nasional Pelatihan Manajemen Organisasi Perempuan</div><div class="text-sm text-slatewarm">Kementerian Pembangunan Daerah Tertinggal (KPDT RI)</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2010 – 2014</div>
+        </div>
+        <div data-cat="konsultan" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Fasilitator Nasional Workshop Pencegahan HIV-AIDS</div><div class="text-sm text-slatewarm">Global Fund</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2010 – 2012</div>
+        </div>
+        <div data-cat="konsultan" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Pelatih Nasional Peningkatan Pendidik &amp; Tenaga Kependidikan PAUD</div><div class="text-sm text-slatewarm">KOWANI bekerjasama dengan Kemdikbud RI</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2009 – 2014</div>
+        </div>
+        <div data-cat="akademik" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Guru / Pengajar</div><div class="text-sm text-slatewarm">Madrasah Aliyah Al-Jihad Tanjung Priok, Jakarta</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2009</div>
+        </div>
+        <div data-cat="konsultan" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Staf Bidang HUMAS</div><div class="text-sm text-slatewarm">Lembaga Pertiwi Bangsa (LPB)</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2007</div>
+        </div>
+        <div data-cat="akademik" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Peneliti Lapangan</div><div class="text-sm text-slatewarm">Pusat Studi Sosial Asia Tenggara (PPSAT) UGM</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2004 – 2005</div>
+        </div>
+        <div data-cat="konsultan" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Pemantau Pemilu</div><div class="text-sm text-slatewarm">Jaringan Pemantau Pemilu (JAMPPI)</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2004</div>
+        </div>
+        <div data-cat="akademik" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Guru / Pengajar SMP dan SMK</div><div class="text-sm text-slatewarm">Yayasan Miftahul Jannah (YMJ) Ciputat</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2004</div>
+        </div>
+        <div data-cat="akademik" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Peneliti dan Koordinator Bidang Pendidikan dan Kajian</div><div class="text-sm text-slatewarm">DIALOGIA</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2003 – 2005</div>
+        </div>
+        <div data-cat="akademik" class="career-item p-5 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition">
+          <div><div class="font-medium text-charcoal text-base">Peneliti Lepas</div><div class="text-sm text-slatewarm">LSM Ahimsa</div></div>
+          <div class="text-xs uppercase tracking-widest text-gold font-medium shrink-0 sm:text-right">2003 – 2005</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. Publikasi & Hasil Penelitian (Static HTML + Filter) -->
+  <section id="publikasi" class="py-16 md:py-20 px-6 border-b border-hairline">
+    <div class="max-w-5xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="text-xs uppercase tracking-[0.24em] text-gold font-medium mb-2">04 / Karya Ilmiah</p>
+          <h2 class="font-serif text-3xl md:text-4xl font-semibold text-charcoal">Publikasi &amp; Hasil Penelitian</h2>
+        </div>
+        <div class="w-full md:w-72 no-print">
+          <input type="text" id="searchPub" placeholder="Cari judul jurnal, buku, riset..." class="w-full px-4 py-2 text-sm bg-ivory border border-hairline focus:outline-none focus:border-gold" />
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-8 no-print" id="pubFilters">
+        <button type="button" data-filter="all" class="pub-btn tab-active px-4 py-2 text-xs uppercase tracking-wider border border-hairline transition">Semua (24)</button>
+        <button type="button" data-filter="jurnal" class="pub-btn px-4 py-2 text-xs uppercase tracking-wider border border-hairline bg-ivory hover:border-gold transition">Jurnal Ilmiah</button>
+        <button type="button" data-filter="penelitian" class="pub-btn px-4 py-2 text-xs uppercase tracking-wider border border-hairline bg-ivory hover:border-gold transition">Penelitian &amp; Akademik</button>
+        <button type="button" data-filter="buku" class="pub-btn px-4 py-2 text-xs uppercase tracking-wider border border-hairline bg-ivory hover:border-gold transition">Buku, Artikel &amp; Sastra</button>
+      </div>
+
+      <div id="pubList" class="grid md:grid-cols-2 gap-5">
+        <article data-cat="jurnal" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2023</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Jurnal</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Academic Resilience of Lecturers at State and Private Islamic Universities During the Pandemic: Meaning, Adaptation, and Innovation</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Tarbawi: Jurnal Keilmuan Manajemen Pendidikan, Vol. 9 No. 01, hlm. 109–122 (UIN Sultan Maulana Hasanuddin Banten)</p>
+        </article>
+
+        <article data-cat="jurnal" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2023</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Jurnal</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Personal and Contextual Factors and Academic Resilience of Lecturers at State and Private Islamic Universities During Pandemic</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Pedagogik: Jurnal Pendidikan, Vol. 10 No. 1 (Universitas Nurul Jadid, Probolinggo)</p>
+        </article>
+
+        <article data-cat="penelitian" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2023</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Penelitian</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Kendala dan Tantangan Pelaksanaan Kebijakan Merdeka Belajar-Kampus Merdeka (MBKM) yang Dihadapi oleh Kalangan Mahasiswa di Lingkungan PTKIN dan PTKIS</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Laporan Hasil Penelitian</p>
+        </article>
+
+        <article data-cat="jurnal" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2023</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Jurnal</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Readiness and Challenges of Indonesian Health Higher Education Independent Accreditation Institutions</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Al-Tanzim: Jurnal Manajemen Pendidikan Islam, Vol. 7 No. 2 (UNUJA)</p>
+        </article>
+
+        <article data-cat="jurnal" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2022</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Jurnal</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Lembaga Akreditasi Mandiri Ekonomi, Manajemen, Bisnis dan Akuntansi (LAMEMBA) Sebagai Lembaga Akreditasi Mandiri: Sejarah Perkembangan, Kesiapan dan Tantangan</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Idaarah: Jurnal Manajemen Pendidikan, Vol. 6 No. 2 (UIN Alauddin Makassar &amp; PPMPI)</p>
+        </article>
+
+        <article data-cat="jurnal" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2022</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Jurnal</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Sejarah Perkembangan Lembaga Akreditasi Mandiri Pendidikan Tinggi Kesehatan Indonesia (LAMPTKes)</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Damhil Education Journal, Vol. 2 No. 2 (Program Doktor Universitas Negeri Gorontalo)</p>
+        </article>
+
+        <article data-cat="jurnal" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2022</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Jurnal</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Islamic Philanthropy Program as a Freedom to Learn-Independent Campus’s (MBKM) Humanitarian Project</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Jurnal Bimas Islam Kemenag RI, Vol. 15 No. 2 (Ditjen Bimas Islam Kemenag RI)</p>
+        </article>
+
+        <article data-cat="jurnal" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2022</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Jurnal</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Arah dan Perubahan Kebijakan Seleksi Mandiri Calon Mahasiswa Program Sarjana PTN di Indonesia dari Tahun 2012 ke Tahun 2022</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">iMProvement MP UNJ, Vol. 09 No. 02 (Prodi Manajemen Pendidikan UNJ)</p>
+        </article>
+
+        <article data-cat="jurnal" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2022</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Jurnal</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Perkembangan, Kesiapan dan Masalah yang Dihadapi oleh Lembaga Akreditasi Mandiri Kependidikan (LAMDIK) Sebagai Lembaga Akreditasi Mandiri</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Edukasiana: Journal of Islamic Education, Vol. 1 Issue 2, hlm. 81–96 (Universitas Darunnajah Jakarta)</p>
+        </article>
+
+        <article data-cat="penelitian" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2022</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Penelitian</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Ketangguhan Akademik (Academic Resilience) Para Pengajar/Dosen di Lingkungan PTKIN dan PTKAIS di Jabodetabek di Masa Pandemi</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Laporan Penelitian: Pemaknaan, Tingkat Adaptasi dan Faktor-Faktor Potensial Penopang Ketangguhan Akademik Dosen</p>
+        </article>
+
+        <article data-cat="buku" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2019</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Buku</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Penulis Buku: Peran dan Program Bidang Agama KOWANI Periode 2014–2019</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Kongres Wanita Indonesia (KOWANI)</p>
+        </article>
+
+        <article data-cat="buku" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2019</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Buku</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Wajah KOWANI dalam Membentuk Kematangan Beragama di Indonesia</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Dalam Buku Bunga Rampai: Gerakan Literasi dari KOWANI untuk Bangsa</p>
+        </article>
+
+        <article data-cat="penelitian" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2014</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Disertasi</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Kebijakan Publik Pendidikan Tinggi di Indonesia Pascareformasi: Studi Kasus Proses Pengusulan, Pembahasan dan Pengesahan UU No. 12 Tahun 2012 tentang Pendidikan Tinggi</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Disertasi Doktor Manajemen Pendidikan, Universitas Negeri Jakarta</p>
+        </article>
+
+        <article data-cat="penelitian" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2014</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Prosiding</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Penguatan Sumber Daya Manusia Melalui Peran Pendidikan Tinggi dalam Menyiapkan SDM Menghadapi Masyarakat Ekonomi ASEAN</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Prosiding Seminar Nasional Fakultas Ekonomi UNJ</p>
+        </article>
+
+        <article data-cat="buku" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2008</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Buku</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Editor Buku: Mengurai Kepemimpinan Perempuan</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Buku Antologi Kepemimpinan</p>
+        </article>
+
+        <article data-cat="penelitian" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2008</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Tesis</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Kepemimpinan Kepala Sekolah dalam Peningkatan Prestasi Kerja Karyawan pada KB-TK, SMP dan SMA Labschool Jakarta</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Tesis Magister Manajemen Pendidikan, Universitas Negeri Jakarta</p>
+        </article>
+
+        <article data-cat="buku" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2006</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Buku</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Penyunting Tata Bahasa Buku: KOPRI Dililit Sejarah</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Penerbitan Organisasi KOPRI PMII</p>
+        </article>
+
+        <article data-cat="penelitian" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2005</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Skripsi</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Pelaksanaan Supervisi Pendidikan pada MAN Model: Perbandingan antara MAN Model Singkawang Kal-Bar dengan MAN 4 Model Jakarta Selatan</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Skripsi Sarjana, FITK UIN Syarif Hidayatullah Jakarta</p>
+        </article>
+
+        <article data-cat="penelitian" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2004</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Riset</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Dinamika Konglomerasi Media Massa Cetak dan Media Penyiaran Televisi Swasta di Indonesia Pasca Rezim Orde Baru Soeharto (Mei 1998 – September 2004)</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Asisten Peneliti Lapangan — Kerjasama PSSAT UGM dengan Litbang Harian Kompas Jakarta</p>
+        </article>
+
+        <article data-cat="penelitian" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2004</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Riset</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Pengembangan Lembaga Ekonomi Komunitas Masyarakat Petani-Pedesaan di Kabupaten Sleman, Yogyakarta</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Asisten Peneliti Lapangan (Kec. Ngemplak &amp; Kalasan) — Kerjasama Dikti-Diknas dengan PSSAT UGM</p>
+        </article>
+
+        <article data-cat="penelitian" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2004</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Riset</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Pelaksanaan Reformasi Pendidikan bagi Institusi Pendidikan Menengah Atas di Provinsi DIY dan Jateng</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Asisten Peneliti Lapangan — Kerjasama Dikti-Diknas dengan PSSAT UGM</p>
+        </article>
+
+        <article data-cat="buku" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2003</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Artikel</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Artikel: Kegelisahan Aktivis Kampus</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Diterbitkan oleh BEM UIN Syarif Hidayatullah Jakarta</p>
+        </article>
+
+        <article data-cat="buku" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2002</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Sastra</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Cerpen: Ah Ancah</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Diterbitkan oleh Majalah Syir'ah</p>
+        </article>
+
+        <article data-cat="buku" class="pub-item p-6 bg-ivory border border-hairline flex flex-col justify-between hover:border-gold transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-widest text-gold font-semibold">2002</span>
+              <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 bg-cream text-slatewarm border border-hairline">Sastra</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-charcoal leading-snug mb-3">Puisi: Aku dan Pelacur</h3>
+          </div>
+          <p class="text-xs text-slatewarm leading-relaxed pt-3 border-t border-hairline">Diterbitkan oleh Majalah Syir'ah</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. Pengalaman Organisasi & Pengabdian (Static HTML + Search) -->
+  <section id="organisasi" class="py-16 md:py-20 px-6 bg-cream/30">
+    <div class="max-w-5xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="text-xs uppercase tracking-[0.24em] text-gold font-medium mb-2">05 / Kepemimpinan &amp; Jejaring</p>
+          <h2 class="font-serif text-3xl md:text-4xl font-semibold text-charcoal">Organisasi &amp; Pengabdian Masyarakat</h2>
+        </div>
+        <div class="w-full md:w-72 no-print">
+          <input type="text" id="searchOrg" placeholder="Cari KOWANI, Fatayat, PMII, Hebitren..." class="w-full px-4 py-2 text-sm bg-ivory border border-hairline focus:outline-none focus:border-gold" />
+        </div>
+      </div>
+
+      <p class="text-sm text-slatewarm mb-8 leading-relaxed bg-ivory p-5 border border-hairline">
+        Aktif dalam berbagai kegiatan penulisan, diskusi, dan penelitian di forum studi <em>Makar, Piramid, Formaci, Sensasi, Dialogia, PPSAT UGM, Ahimsa</em>, serta menjadi pembicara, moderator, dan penanggung jawab berbagai seminar, pelatihan, dan lokakarya nasional.
+      </p>
+
+      <div id="orgList" class="space-y-3">
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Bendahara Umum</span><span class="text-slatewarm text-sm"> &mdash; Forum Komunikasi Dosen Seluruh Indonesia (FKDSI)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2026 – Sekarang</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Anggota Bidang Organisasi dan Kerjasama</span><span class="text-slatewarm text-sm"> &mdash; Perkumpulan Program Studi Manajemen Pendidikan Islam (PPMPI)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2025 – Sekarang</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Direktur Tata Kelola dan Sumberdaya</span><span class="text-slatewarm text-sm"> &mdash; Dewan Eksekutif Nasional (DEN) Wakaf, Infaq, Shodaqoh, Pesantren (WIZSTREN)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2025 – Sekarang</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Wakil Sekretaris</span><span class="text-slatewarm text-sm"> &mdash; PC IKA PMII Ciputat, Tangerang Selatan, Provinsi Banten</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2025 – Sekarang</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Majelis Pemilihan Mahasiswa (MPM)</span><span class="text-slatewarm text-sm"> &mdash; UIN Syarif Hidayatullah Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2025</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Bidang Advokasi dan Hukum</span><span class="text-slatewarm text-sm"> &mdash; DPP Himpunan Ekonomi Bisnis Pesantren (Hebitren) Indonesia</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2025</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Wilayah</span><span class="text-slatewarm text-sm"> &mdash; Majelis Alimat Indonesia (MAI) DKI Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2023 – Sekarang</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Lembaga Konsultasi Pemberdayaan Perempuan dan Perlindungan Anak (LKP3A)</span><span class="text-slatewarm text-sm"> &mdash; PP Fatayat NU</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2022 – Sekarang</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Wakil Bendahara</span><span class="text-slatewarm text-sm"> &mdash; Yayasan Wakaf, Infaq, Shodaqoh, Pesantren (WIZSTREN) DPP Hebitren</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2022 – Sekarang</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Kepala Departemen Ekonomi Kreatif dan Pariwisata</span><span class="text-slatewarm text-sm"> &mdash; DPP Himpunan Ekonomi Bisnis Pesantren (Hebitren) Indonesia</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2022 – 2024</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Wilayah</span><span class="text-slatewarm text-sm"> &mdash; Majelis Alimat Indonesia (MAI) DKI Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2022 – 2023</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Tim Diskusi Dosen</span><span class="text-slatewarm text-sm"> &mdash; FITK UIN Syarif Hidayatullah Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2022</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Koordinator Bidang Litbang</span><span class="text-slatewarm text-sm"> &mdash; PP Fatayat NU</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2020 – 2022</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Umum</span><span class="text-slatewarm text-sm"> &mdash; IKA FITK UIN Syarif Hidayatullah Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2020 – 2022</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Komisaris</span><span class="text-slatewarm text-sm"> &mdash; Indonesian Presidential Studies (IPS)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2020 – Sekarang</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Sekretaris</span><span class="text-slatewarm text-sm"> &mdash; IKA S3 Manajemen Pendidikan UNJ Wilayah DKI Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2020 – 2024</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Wakil Ketua</span><span class="text-slatewarm text-sm"> &mdash; DPD PDI Perjuangan Kalimantan Barat</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2019 – 2021</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Penginisiasi dan Anggota</span><span class="text-slatewarm text-sm"> &mdash; Asosiasi Dosen Pergerakan (ADP)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2019 – Sekarang</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Bidang Sosial, Kesehatan, dan Kesejahteraan Keluarga (Soskeskel)</span><span class="text-slatewarm text-sm"> &mdash; Kongres Wanita Indonesia (KOWANI)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2019 – 2024</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Anggota</span><span class="text-slatewarm text-sm"> &mdash; Asosiasi Dosen Indonesia (ADI)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2018 – Sekarang</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Wakil Sekretaris Jenderal</span><span class="text-slatewarm text-sm"> &mdash; PB IKA PMII</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2018 – 2023</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Presidium</span><span class="text-slatewarm text-sm"> &mdash; Jaringan AKSI</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2017 – 2019</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Wakil Koordinator Bidang Litbang</span><span class="text-slatewarm text-sm"> &mdash; PP Fatayat NU</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2015 – 2020</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Bidang Agama</span><span class="text-slatewarm text-sm"> &mdash; Kongres Wanita Indonesia (KOWANI)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2014 – 2019</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Anggota Bidang Organisasi dan Pendidikan</span><span class="text-slatewarm text-sm"> &mdash; PP Fatayat NU</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2010 – 2015</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Kelas S3 Manajemen Pendidikan</span><span class="text-slatewarm text-sm"> &mdash; Universitas Negeri Jakarta (UNJ)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2009 – 2014</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Wakil Ketua Bidang IPTEK, Pendidikan, Seni dan Budaya</span><span class="text-slatewarm text-sm"> &mdash; Kongres Wanita Indonesia (KOWANI)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2009 – 2014</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua II Bidang Jaringan dan Pengembangan Organisasi</span><span class="text-slatewarm text-sm"> &mdash; PB KOPRI PMII</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2008</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Staf Bidang Iptek, Pendidikan dan Seni Budaya</span><span class="text-slatewarm text-sm"> &mdash; Kongres Wanita Indonesia (KOWANI)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2008</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Staf Bidang Pengembangan Organisasi</span><span class="text-slatewarm text-sm"> &mdash; Forum Wacana Pascasarjana UNJ</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2008</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Sekretaris Bidang Jaringan</span><span class="text-slatewarm text-sm"> &mdash; Gerakan Perempuan Untuk Perlindungan Buruh Migran (GPPBM)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2007</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Staf Bidang Keilmuan</span><span class="text-slatewarm text-sm"> &mdash; Forum Wacana Pascasarjana UNJ</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2006</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua V Bidang Pers dan Pengembangan Wacana</span><span class="text-slatewarm text-sm"> &mdash; PB KOPRI PMII</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2005</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Wakil Sekretaris</span><span class="text-slatewarm text-sm"> &mdash; PMII Cabang Ciputat</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2005</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Umum</span><span class="text-slatewarm text-sm"> &mdash; KOPRI PMII Cabang Ciputat</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2004</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Menteri Hubungan Antar Perguruan Tinggi (HAPT)</span><span class="text-slatewarm text-sm"> &mdash; Badan Eksekutif Mahasiswa (BEM) UIN Syarif Hidayatullah Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2003</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Umum DPW Partai Persatuan Mahasiswa (PPM)</span><span class="text-slatewarm text-sm"> &mdash; FITK UIN Syarif Hidayatullah Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2003</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Koordinator Jurusan KISP</span><span class="text-slatewarm text-sm"> &mdash; Lembaga Dakwah Kampus (LDK) UIN Syarif Hidayatullah Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2003</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Koordinator Penerbitan</span><span class="text-slatewarm text-sm"> &mdash; Ikatan Remaja Masjid Fathullah (IRMAFA) UIN Syarif Hidayatullah Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2002</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Pendiri &amp; Pemimpin Redaksi Buletin Hijriyah</span><span class="text-slatewarm text-sm"> &mdash; Kader PMII Tarbiyah UIN Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2002</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Koordinator Litbang</span><span class="text-slatewarm text-sm"> &mdash; PMII KOMFAKTAR UIN Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2002</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Staf Departemen Hubungan Antar Perguruan Tinggi (HAPT)</span><span class="text-slatewarm text-sm"> &mdash; BEM UIN Syarif Hidayatullah Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2002</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Deklarator Berdirinya 7 Rayon PMII</span><span class="text-slatewarm text-sm"> &mdash; Komisariat Fakultas Tarbiyah (KOMFAKTAR) UIN Jakarta</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2002</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Pendiri</span><span class="text-slatewarm text-sm"> &mdash; PC IPPNU Cabang Singkawang</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2000</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Wakil Ketua &amp; Delegasi Kongres XII Fatayat NU (Bandung)</span><span class="text-slatewarm text-sm"> &mdash; Fatayat NU Cabang Bengkayang, Kal-Bar</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">1999 – 2000</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua</span><span class="text-slatewarm text-sm"> &mdash; Kajian Islam Siswa Singkawang (KISS)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2000 – 2001</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua Sangga Kerja &amp; Sekretaris Dewan Ambalan</span><span class="text-slatewarm text-sm"> &mdash; Gerakan Pramuka Gugus Depan Kab. Bengkayang Kwarran Roban Singkawang</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">2000 – 2001</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Bendahara</span><span class="text-slatewarm text-sm"> &mdash; Majelis Perwakilan Kelas (MPK)</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">1998 – 1999</span></div>
+        <div class="org-item p-4 bg-ivory border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:border-gold transition"><div><span class="font-medium text-charcoal">Ketua OSIS</span><span class="text-slatewarm text-sm"> &mdash; MTs Zainul Ulum Singkawang</span></div><span class="text-xs uppercase tracking-widest text-gold font-medium shrink-0">1996 – 1997</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 border-t border-hairline bg-ivory text-center">
+    <div class="max-w-4xl mx-auto">
+      <p class="font-serif text-2xl font-semibold text-charcoal mb-2">Dr. Khalilah, M.Pd.</p>
+      <p class="text-xs uppercase tracking-[0.2em] text-slatewarm mb-6">
+        Jakarta Selatan &bull; khalilahkholilghozali@gmail.com &bull; 0812-8079-9716
+      </p>
+      <div class="w-24 mx-auto gold-rule mb-6"></div>
+      <p class="text-xs text-slatewarm/80">
+        &copy; 2026 Dr. Khalilah, M.Pd. &mdash; Daftar Riwayat Hidup Resmi.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let currentCareerCat = 'all';
+      let currentPubCat = 'all';
+
+      function filterItems(selector, cat, query) {
+        const q = (query || '').toLowerCase().trim();
+        document.querySelectorAll(selector).forEach(el => {
+          const itemCat = el.getAttribute('data-cat') || 'all';
+          const text = el.textContent.toLowerCase();
+          const matchCat = cat === 'all' || itemCat === cat;
+          const matchQuery = !q || text.includes(q);
+          el.classList.toggle('is-hidden', !(matchCat && matchQuery));
+        });
+      }
+
+      document.querySelectorAll('.career-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.career-btn').forEach(b => b.classList.remove('tab-active'));
+          btn.classList.add('tab-active');
+          currentCareerCat = btn.getAttribute('data-filter');
+          filterItems('.career-item', currentCareerCat, document.getElementById('searchCareer').value);
+        });
+      });
+
+      document.querySelectorAll('.pub-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.pub-btn').forEach(b => b.classList.remove('tab-active'));
+          btn.classList.add('tab-active');
+          currentPubCat = btn.getAttribute('data-filter');
+          filterItems('.pub-item', currentPubCat, document.getElementById('searchPub').value);
+        });
+      });
+
+      const searchCareer = document.getElementById('searchCareer');
+      if (searchCareer) {
+        searchCareer.addEventListener('input', e => filterItems('.career-item', currentCareerCat, e.target.value));
+      }
+
+      const searchPub = document.getElementById('searchPub');
+      if (searchPub) {
+        searchPub.addEventListener('input', e => filterItems('.pub-item', currentPubCat, e.target.value));
+      }
+
+      const searchOrg = document.getElementById('searchOrg');
+      if (searchOrg) {
+        searchOrg.addEventListener('input', e => filterItems('.org-item', 'all', e.target.value));
+      }
+    })();
+  </script>
+</body>
+</html>
